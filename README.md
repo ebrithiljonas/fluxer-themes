@@ -1,36 +1,25 @@
-# Tokyo Night for Fluxer
+# Fluxer Themes
 
-A dark theme for Fluxer using the Tokyo Night (night) palette.
+A collection of custom themes for [Fluxer](https://fluxer.app).
+
+## Themes
+
+| Theme                              | Description                                        |
+| ---------------------------------- | -------------------------------------------------- |
+| [Tokyo Night](themes/tokyo-night/) | Dark theme using the Tokyo Night (night) palette.  |
 
 ## Install
 
 1. Open Fluxer and go to **User Settings > Themes**.
-2. Import `tokyo-night.css` in **Your themes**, then enable it.
+2. Import the theme's `.css` file in **Your themes**, then enable it.
 
-Alternative: paste the contents of `tokyo-night.css` into **Quick CSS**.
+Alternative: paste the CSS into **Quick CSS**.
 
 If something looks broken, Fluxer shows a keyboard shortcut in the Quick CSS
 section that turns custom CSS off.
 
-## Palette
+## Adding a theme
 
-| Role                   | Color     |
-| ---------------------- | --------- |
-| Chat background        | `#1a1b26` |
-| Sidebars               | `#16161e` |
-| Inputs and cards       | `#1f2335` |
-| Hover and raised areas | `#292e42` |
-| Text                   | `#c0caf5` |
-| Brand (blue)           | `#7aa2f7` |
-| Links (cyan)           | `#7dcfff` |
-| Mentions of everyone   | `#bb9af7` |
-| Online / success       | `#9ece6a` |
-| Idle / warning         | `#e0af68` |
-| Do not disturb / error | `#f7768e` |
-
-## What is covered
-
-Backgrounds, text, buttons, presence dots, mentions, replies, alerts, tables,
-scrollbars, ANSI code blocks and syntax highlighting.
-
-The theme only sets CSS variables. It loads no external files and changes no layout.
+Create `themes/<name>/` containing `<name>.css` and a `README.md`, then add it
+to the table above. Themes should only set CSS variables, load no external
+files and change no layout.

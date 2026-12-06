@@ -1,0 +1,298 @@
+/**
+ * @name Tokyo Night Light
+ * @description The Tokyo Night Light color palette for Fluxer.
+ * @version 1.0.0
+ * @tags light, tokyo-night, blue
+ */
+
+:root,
+.theme-dark,
+.theme-coal,
+.theme-dark_legacy,
+.theme-light {
+	color-scheme: light;
+
+	/* Surfaces */
+	--background-primary: #cbcdd6;
+	--background-secondary: #d6d8df;
+	--background-secondary-lighter: #e6e7ed;
+	--background-secondary-alt: #dcdee5;
+	--background-tertiary: #cfd1da;
+	--background-channel-header: #dcdee5;
+	--background-header-primary: #cfd1da;
+	--background-header-primary-hover: #c1c3cd;
+	--background-header-secondary: #cfd1da;
+	--background-textarea: #dcdee5;
+	--composer-surface-color: #e6e7ed;
+	--form-surface-background: #dcdee5;
+	--guild-list-foreground: #cfd1da;
+	--guilds-layout-item-bg: #cfd1da;
+	--guild-badge-surface: #d6d8df;
+	--bg-primary: #cbcdd6;
+	--bg-secondary: #d6d8df;
+	--bg-tertiary: #cfd1da;
+	--bg-hover: color-mix(in srgb, #2959aa 8%, transparent);
+	--bg-active: color-mix(in srgb, #2959aa 16%, transparent);
+	--background-modifier-hover: color-mix(in srgb, #2959aa 8%, transparent);
+	--background-modifier-selected: color-mix(in srgb, #2959aa 16%, transparent);
+	--background-modifier-accent: color-mix(in srgb, #343b58 12%, transparent);
+	--background-modifier-accent-focus: color-mix(in srgb, #343b58 22%, transparent);
+	--surface-interactive-hover-bg: color-mix(in srgb, #2959aa 8%, transparent);
+	--surface-interactive-selected-bg: color-mix(in srgb, #2959aa 16%, transparent);
+	--surface-interactive-selected-color: #343b58;
+	--panel-control-bg: #cbcdd6;
+	--panel-control-border: color-mix(in srgb, #b4b7c4 70%, transparent);
+	--panel-control-divider: color-mix(in srgb, #b4b7c4 60%, transparent);
+	--panel-control-highlight: color-mix(in srgb, #343b58 4%, transparent);
+	--user-area-divider-color: color-mix(in srgb, #343b58 6%, transparent);
+
+	/* Borders, focus and scrollbars */
+	--border-color: color-mix(in srgb, #b4b7c4 60%, transparent);
+	--border-color-hover: #b4b7c4;
+	--border-color-focus: color-mix(in srgb, #2959aa 60%, transparent);
+	--focus-primary: #2959aa;
+	--floating-surface-ring-color: color-mix(in srgb, #343b58 4%, transparent);
+	--floating-surface-ring-color-strong: color-mix(in srgb, #343b58 8%, transparent);
+	--skeleton-chrome-border-color: color-mix(in srgb, #343b58 4%, transparent);
+	--scrollbar-thumb-bg: color-mix(in srgb, #b4b7c4 80%, transparent);
+	--scrollbar-thumb-bg-hover: #888b94;
+	--scrollbar-track-bg: transparent;
+
+	/* Text */
+	--text-primary: #343b58;
+	--text-secondary: #40434f;
+	--text-chat: #343b58;
+	--text-chat-muted: #4f5573;
+	--text-primary-muted: #4f5573;
+	--text-tertiary: #606269;
+	--text-tertiary-muted: #707280;
+	--text-tertiary-secondary: #707280;
+	--text-link: #006c86;
+	--text-warning: #8f5e15;
+	--text-selection: color-mix(in srgb, #acb0bf 70%, transparent);
+	--message-timestamp-color: #707280;
+	--interactive-active: #1f2433;
+	--interactive-muted: #b4b7c4;
+
+	/* Brand and accents */
+	--brand-primary: #2959aa;
+	--brand-secondary: #234c91;
+	--brand-primary-pressed: #234c91;
+	--brand-primary-light: #65359d;
+	--brand-primary-foreground: #2959aa;
+	--brand-primary-fill: #e6e7ed;
+	--brand-primary-light-fill: #e6e7ed;
+	--text-on-brand-primary: #e6e7ed;
+	--text-on-brand-primary-light: #e6e7ed;
+	--brand-tint: color-mix(in srgb, #2959aa 28%, #d6d8df);
+	--brand-tint-hover: color-mix(in srgb, #2959aa 38%, #d6d8df);
+	--brand-tint-border: #2959aa;
+	--text-on-brand-tint: #343b58;
+	--accent-primary: #2959aa;
+	--accent-info: #006c86;
+	--accent-success: #385f0d;
+	--accent-warning: #8f5e15;
+	--accent-danger: #8c4351;
+	--accent-purple: #65359d;
+	--plutonium: #2959aa;
+	--plutonium-hover: #234c91;
+	--plutonium-text: #e6e7ed;
+	--plutonium-icon: #965027;
+
+	/* Presence and status */
+	--status-online: #385f0d;
+	--status-idle: #8f5e15;
+	--status-dnd: #8c4351;
+	--status-offline: #707280;
+	--status-danger: #8c4351;
+	--status-warning: #8f5e15;
+
+	/* Buttons and voice controls */
+	--button-primary-fill: #385f0d;
+	--button-primary-active-fill: #2f5009;
+	--button-primary-text: #e6e7ed;
+	--button-secondary-fill: #cfd1da;
+	--button-secondary-active-fill: #c1c3cd;
+	--button-secondary-text: #343b58;
+	--button-secondary-active-text: #343b58;
+	--button-danger-fill: #8c4351;
+	--button-danger-active-fill: #6f3540;
+	--button-danger-text: #e6e7ed;
+	--button-danger-outline-border: #8c4351;
+	--button-danger-outline-text: #8c4351;
+	--button-danger-outline-active-fill: color-mix(in srgb, #8c4351 18%, transparent);
+	--button-danger-outline-active-border: transparent;
+	--button-ghost-text: #343b58;
+	--button-inverted-fill: #343b58;
+	--button-inverted-text: #e6e7ed;
+	--button-outline-border: #b4b7c4;
+	--button-outline-text: #343b58;
+	--button-outline-active-fill: color-mix(in srgb, #2959aa 16%, transparent);
+	--button-outline-active-border: #2959aa;
+	--control-button-normal-bg: transparent;
+	--control-button-normal-text: #484c61;
+	--control-button-hover-bg: #cfd1da;
+	--control-button-hover-text: #343b58;
+	--control-button-active-bg: #c1c3cd;
+	--control-button-active-text: #343b58;
+	--control-button-danger-text: #8c4351;
+	--control-button-danger-hover-bg: color-mix(in srgb, #8c4351 20%, transparent);
+
+	/* Mentions, replies and spoilers */
+	--markup-mention-text: #2959aa;
+	--markup-mention-fill: color-mix(in srgb, #2959aa 18%, transparent);
+	--markup-mention-border: color-mix(in srgb, #2959aa 30%, transparent);
+	--markup-everyone-text: #65359d;
+	--markup-everyone-fill: color-mix(in srgb, #65359d 18%, transparent);
+	--markup-everyone-border: color-mix(in srgb, #65359d 30%, transparent);
+	--markup-here-text: #8f5e15;
+	--markup-here-fill: color-mix(in srgb, #8f5e15 18%, transparent);
+	--markup-here-border: color-mix(in srgb, #8f5e15 30%, transparent);
+	--markup-jump-link-text: #006c86;
+	--markup-jump-link-fill: color-mix(in srgb, #006c86 12%, transparent);
+	--markup-jump-link-hover-fill: color-mix(in srgb, #006c86 22%, transparent);
+	--markup-interactive-hover-text: #006c86;
+	--markup-interactive-hover-fill: color-mix(in srgb, #006c86 28%, transparent);
+	--message-mention-color: #8f5e15;
+	--message-mention-bg: color-mix(in srgb, #8f5e15 10%, transparent);
+	--message-mention-bg-hover: color-mix(in srgb, #8f5e15 14%, transparent);
+	--message-reply-color: #2959aa;
+	--message-reply-bg: color-mix(in srgb, #2959aa 10%, transparent);
+	--message-unknown-warning-color: #965027;
+	--message-preview-card-background: color-mix(in srgb, #343b58 2%, transparent);
+	--message-preview-card-border: color-mix(in srgb, #343b58 8%, transparent);
+	--message-preview-card-divider: color-mix(in srgb, #343b58 5%, transparent);
+	--spoiler-overlay-color: color-mix(in srgb, #343b58 20%, transparent);
+	--spoiler-overlay-hover-color: color-mix(in srgb, #343b58 35%, transparent);
+
+	/* Alerts, quotes and tables */
+	--alert-note-color: #2959aa;
+	--alert-tip-color: #33635c;
+	--alert-important-color: #65359d;
+	--alert-warning-color: #8f5e15;
+	--alert-caution-color: #8c4351;
+	--bg-blockquote: #dcdee5;
+	--bg-table-header: #cfd1da;
+	--bg-table-row-even: #dcdee5;
+	--bg-table-row-odd: #e6e7ed;
+
+	/* Code */
+	--bg-code: #d6d8df;
+	--bg-code-block: #d6d8df;
+	--code-inline-bg: #d6d8df;
+	--code-block-bg: #d6d8df;
+	--code-block-border: color-mix(in srgb, #b4b7c4 60%, transparent);
+	--code-block-highlight: color-mix(in srgb, #2959aa 12%, transparent);
+	--code-text: #343b58;
+	--text-code: #343b58;
+	--code-muted: #888b94;
+
+	/* ANSI code blocks */
+	--ansi-fg-black: #343b58;
+	--ansi-fg-bright-black: #888b94;
+	--ansi-fg-red: #8c4351;
+	--ansi-fg-bright-red: #a8505f;
+	--ansi-fg-green: #385f0d;
+	--ansi-fg-bright-green: #4c7a14;
+	--ansi-fg-yellow: #8f5e15;
+	--ansi-fg-bright-yellow: #965027;
+	--ansi-fg-blue: #2959aa;
+	--ansi-fg-bright-blue: #3a68b8;
+	--ansi-fg-magenta: #65359d;
+	--ansi-fg-bright-magenta: #7b43ba;
+	--ansi-fg-cyan: #006c86;
+	--ansi-fg-bright-cyan: #006c86;
+	--ansi-fg-white: #707280;
+	--ansi-fg-bright-white: #606269;
+	--ansi-bg-black: #343b58;
+	--ansi-bg-bright-black: #b4b7c4;
+	--ansi-bg-red: #8c4351;
+	--ansi-bg-bright-red: #a8505f;
+	--ansi-bg-green: #385f0d;
+	--ansi-bg-bright-green: #4c7a14;
+	--ansi-bg-yellow: #8f5e15;
+	--ansi-bg-bright-yellow: #965027;
+	--ansi-bg-blue: #2959aa;
+	--ansi-bg-bright-blue: #3a68b8;
+	--ansi-bg-magenta: #65359d;
+	--ansi-bg-bright-magenta: #7b43ba;
+	--ansi-bg-cyan: #006c86;
+	--ansi-bg-bright-cyan: #006c86;
+	--ansi-bg-white: #707280;
+	--ansi-bg-bright-white: #606269;
+	--ansi-inverse-bg: #343b58;
+	--ansi-inverse-text: #e6e7ed;
+
+	/* Syntax highlighting */
+	--arb-bg-dark: #d6d8df;
+	--arb-fg-dark: #343b58;
+	--arb-at-dark: #65359d;
+	--arb-c-dark: #888b94;
+	--arb-cb-dark: #965027;
+	--arb-cd-dark: #888b94;
+	--arb-ch-dark: #8f5e15;
+	--arb-cn-dark: #965027;
+	--arb-co-dark: #965027;
+	--arb-cr-dark: #888b94;
+	--arb-cs-dark: #8f5e15;
+	--arb-da-dark: #8f5e15;
+	--arb-dd-dark: #8c4351;
+	--arb-dr-dark: #8c4351;
+	--arb-eb-dark: #33635c;
+	--arb-em-dark: #8f5e15;
+	--arb-er-dark: #8c4351;
+	--arb-ex-dark: #006c86;
+	--arb-f-dark: #2959aa;
+	--arb-fb-dark: #2959aa;
+	--arb-fc-dark: #2959aa;
+	--arb-fd-dark: #2959aa;
+	--arb-fm-dark: #2959aa;
+	--arb-in-dark: #006c86;
+	--arb-k-dark: #65359d;
+	--arb-kc-dark: #006c86;
+	--arb-kd-dark: #65359d;
+	--arb-ke-dark: #65359d;
+	--arb-kf-dark: #65359d;
+	--arb-ki-dark: #006c86;
+	--arb-km-dark: #006c86;
+	--arb-ko-dark: #65359d;
+	--arb-kp-dark: #006c86;
+	--arb-kr-dark: #65359d;
+	--arb-kt-dark: #006c86;
+	--arb-ky-dark: #65359d;
+	--arb-l-dark: #006c86;
+	--arb-m-dark: #006c86;
+	--arb-n-dark: #965027;
+	--arb-ns-dark: #33635c;
+	--arb-o-dark: #0f4b6e;
+	--arb-p-dark: #0f4b6e;
+	--arb-pb-dark: #0f4b6e;
+	--arb-pd-dark: #0f4b6e;
+	--arb-pp-dark: #006c86;
+	--arb-pr-dark: #33635c;
+	--arb-ps-dark: #0f4b6e;
+	--arb-rp-dark: #0f4b6e;
+	--arb-rx-dark: #0f4b6e;
+	--arb-s-dark: #385f0d;
+	--arb-sc-dark: #65359d;
+	--arb-se-dark: #0f4b6e;
+	--arb-sp-dark: #0f4b6e;
+	--arb-ss-dark: #385f0d;
+	--arb-st-dark: #65359d;
+	--arb-t-dark: #006c86;
+	--arb-tb-dark: #006c86;
+	--arb-td-dark: #33635c;
+	--arb-te-dark: #343b58;
+	--arb-tf-dark: #006c86;
+	--arb-tg-dark: #8c4351;
+	--arb-tl-dark: #33635c;
+	--arb-tq-dark: #006c86;
+	--arb-tr-dark: #8c4351;
+	--arb-tt-dark: #343b58;
+	--arb-tu-dark: #2959aa;
+	--arb-tx-dark: #385f0d;
+	--arb-v-dark: #343b58;
+	--arb-vb-dark: #8c4351;
+	--arb-vm-dark: #8c4351;
+	--arb-vp-dark: #8f5e15;
+}

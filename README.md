@@ -4,9 +4,9 @@ A collection of custom themes for [Fluxer](https://fluxer.app).
 
 ## Themes
 
-| Theme                              | Description                                        |
-| ---------------------------------- | -------------------------------------------------- |
-| [Tokyo Night](themes/tokyo-night/) | Dark theme using the Tokyo Night (night) palette.  |
+| Theme                                                    | Description                                       |
+| -------------------------------------------------------- | ------------------------------------------------- |
+| [Tokyo Night](themes/tokyo-night/tokyo-night.css)        | Dark theme using the Tokyo Night (night) palette. |
 
 ## Install
 
@@ -20,6 +20,5 @@ section that turns custom CSS off.
 
 ## Adding a theme
 
-Create `themes/<name>/` containing `<name>.css` and a `README.md`, then add it
-to the table above. Themes should only set CSS variables, load no external
+Create `themes/<name>/<name>.css` and add it to the table above. Themes should only set CSS variables, load no external
 files and change no layout.
